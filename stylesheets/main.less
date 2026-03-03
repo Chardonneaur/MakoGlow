@@ -1,0 +1,267 @@
+// ============================================================
+//  MakoGlow — Dark theme for Matomo
+//  Palette: Midnight black · Mako emerald · Materia cyan
+// ============================================================
+
+// ── GRAPH SERIES COLORS ──────────────────────────────────────
+// 8 data series, each with 3 shades, all drawn from the
+// life-energy spectrum of an ancient planet.
+
+// Series 0 — Mako emerald (primary)
+@graph-colors-data-series0: #00e676;
+@graph-series0-shade1-color: #69f0ae;
+@graph-series0-shade2-color: #00c853;
+@graph-series0-shade3-color: #00b248;
+
+// Series 1 — Materia cyan (arcane power)
+@graph-colors-data-series1: #18ffff;
+@graph-series1-shade1-color: #84ffff;
+@graph-series1-shade2-color: #00e5ff;
+@graph-series1-shade3-color: #00b8d4;
+
+// Series 2 — Lifestream teal (ancient wisdom)
+@graph-colors-data-series2: #1de9b6;
+@graph-series2-shade1-color: #64ffda;
+@graph-series2-shade2-color: #00bfa5;
+@graph-series2-shade3-color: #00897b;
+
+// Series 3 — Cetra blossom (rare, precious)
+@graph-colors-data-series3: #f48fb1;
+@graph-series3-shade1-color: #fce4ec;
+@graph-series3-shade2-color: #f06292;
+@graph-series3-shade3-color: #e91e63;
+
+// Series 4 — Reactor red (danger / power)
+@graph-colors-data-series4: #ff5252;
+@graph-series4-shade1-color: #ff8a80;
+@graph-series4-shade2-color: #ff1744;
+@graph-series4-shade3-color: #d50000;
+
+// Series 5 — Fire materia (raw energy)
+@graph-colors-data-series5: #ffab40;
+@graph-series5-shade1-color: #ffd180;
+@graph-series5-shade2-color: #ff9100;
+@graph-series5-shade3-color: #ff6d00;
+
+// Series 6 — Master materia (golden, supreme)
+@graph-colors-data-series6: #ffd740;
+@graph-series6-shade1-color: #ffe57f;
+@graph-series6-shade2-color: #ffc400;
+@graph-series6-shade3-color: #ff9f00;
+
+// Series 7 — Dark materia (shadow, corruption)
+@graph-colors-data-series7: #b388ff;
+@graph-series7-shade1-color: #ea80fc;
+@graph-series7-shade2-color: #7c4dff;
+@graph-series7-shade3-color: #651fff;
+
+// ── EVOLUTION GRAPH GRID ─────────────────────────────────────
+.evolution-graph-colors[data-name=grid-background] { color: #0d0d14; }
+.evolution-graph-colors[data-name=grid-border]     { color: #1a3d2e; }
+.evolution-graph-colors[data-name=ticks]           { color: #1a3d2e; }
+
+// ── VISITOR MAP ──────────────────────────────────────────────
+.visitor-map[data-name=no-data-color]      { color: #111120; }
+.visitor-map[data-name=one-country-color]  { color: #00402a; }
+.visitor-map[data-name=no-data-color-grey] { color: #1c1c30; }
+.visitor-map[data-name=water-color]        { color: #070710; }
+
+// ── GLOBAL BASE ───────────────────────────────────────────────
+body {
+    background-color: @theme-color-background-base;
+    color: @theme-color-text;
+}
+
+// ── CARDS / PANELS ────────────────────────────────────────────
+.card,
+.card-content {
+    background-color: @theme-color-background-contrast;
+    border-color: #1a3d2e;
+    // Subtle mako-glow on card edges
+    box-shadow: 0 0 8px rgba(0, 230, 118, 0.06), 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+// ── HEADER ────────────────────────────────────────────────────
+#header,
+.top_bar {
+    background: #0a0f1e;
+    // Thin mako-line at the bottom of the header
+    border-bottom: 1px solid rgba(0, 230, 118, 0.25);
+    box-shadow: 0 2px 12px rgba(0, 230, 118, 0.08);
+}
+
+// ── NAVIGATION / MENU ────────────────────────────────────────
+.nav,
+.menu,
+.leftmenu,
+#secondNavBar,
+.piwik-nav {
+    background-color: @theme-color-background-base;
+    border-right: 1px solid #1a3d2e;
+}
+
+.nav a,
+.menu a,
+.leftmenu a {
+    color: @theme-color-menu-contrast-text;
+    &:hover {
+        color: @theme-color-menu-contrast-textSelected;
+        background-color: rgba(0, 230, 118, 0.08);
+    }
+}
+
+// ── LINKS ─────────────────────────────────────────────────────
+a {
+    color: @theme-color-link;
+    &:hover {
+        color: #84ffff;
+        text-shadow: 0 0 6px rgba(24, 255, 255, 0.35);
+    }
+}
+
+// ── BUTTONS ───────────────────────────────────────────────────
+.btn-primary,
+.btn.btn-flat,
+input[type=submit] {
+    background-color: @theme-color-brand;
+    color: @theme-color-brand-contrast;
+    border-color: @theme-color-brand;
+    box-shadow: 0 0 8px rgba(0, 230, 118, 0.3);
+    &:hover {
+        background-color: #00c853;
+        box-shadow: 0 0 14px rgba(0, 230, 118, 0.55);
+    }
+}
+
+// ── FORM INPUTS ──────────────────────────────────────────────
+input[type=text],
+input[type=email],
+input[type=password],
+input[type=search],
+input[type=number],
+textarea,
+select {
+    background-color: #111120;
+    border: 1px solid #1a3d2e;
+    color: @theme-color-text;
+    &:focus {
+        border-color: @theme-color-focus-ring;
+        box-shadow: 0 0 0 2px rgba(24, 255, 255, 0.6);
+        outline: 2px solid transparent; // visually replaced by box-shadow above
+    }
+}
+
+// ── TABLES ────────────────────────────────────────────────────
+table,
+.dataTable,
+.reportTable {
+    background-color: @theme-color-background-contrast;
+    border-color: #1a3d2e;
+
+    thead tr {
+        background-color: #0a0f1e;
+        color: @theme-color-brand;
+        border-bottom: 1px solid rgba(0, 230, 118, 0.25);
+    }
+
+    tbody tr {
+        border-bottom: 1px solid #111120;
+        &:hover {
+            background-color: rgba(0, 230, 118, 0.05);
+        }
+        &:nth-child(even) {
+            background-color: rgba(17, 17, 32, 0.6);
+        }
+    }
+
+    td, th {
+        border-color: #1a3d2e;
+        color: @theme-color-text;
+    }
+}
+
+// ── CODE & PRE ────────────────────────────────────────────────
+code, pre {
+    background-color: @theme-color-code-background;
+    color: @theme-color-code;
+    border: 1px solid #1a3d2e;
+    font-family: 'Courier New', 'Lucida Console', monospace;
+    // Classic terminal glow
+    text-shadow: 0 0 4px rgba(57, 255, 128, 0.5);
+}
+
+// ── WIDGET TITLES ────────────────────────────────────────────
+.widget .widget-title,
+.card-title {
+    color: @theme-color-widget-title-text;
+    border-bottom: 1px solid rgba(0, 230, 118, 0.2);
+}
+
+// ── SCROLLBAR (Webkit) ────────────────────────────────────────
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #070710;
+}
+::-webkit-scrollbar-thumb {
+    background: #1a3d2e;
+    border-radius: 3px;
+    &:hover {
+        background: #00612e;
+    }
+}
+
+// ── BLOCKQUOTE ────────────────────────────────────────────────
+blockquote {
+    border-left: 3px solid @theme-color-brand;
+    background-color: rgba(0, 230, 118, 0.05);
+    color: @theme-color-text-light;
+}
+
+// ── BADGES / LABELS ──────────────────────────────────────────
+.badge,
+.label {
+    background-color: rgba(0, 230, 118, 0.15);
+    color: @theme-color-brand;
+    border: 1px solid rgba(0, 230, 118, 0.3);
+}
+
+// ── LOADING / PROGRESS ───────────────────────────────────────
+.loadingDiv,
+.loader {
+    border-top-color: @theme-color-brand;
+}
+
+// ── NOTIFICATIONS ────────────────────────────────────────────
+.notification-info,
+.alert-info {
+    background-color: rgba(24, 255, 255, 0.08);
+    border-color: rgba(24, 255, 255, 0.3);
+    color: #84ffff;
+}
+.notification-success,
+.alert-success {
+    background-color: rgba(0, 230, 118, 0.08);
+    border-color: rgba(0, 230, 118, 0.3);
+    color: @theme-color-brand;
+}
+.notification-warning,
+.alert-warning {
+    background-color: rgba(255, 171, 64, 0.08);
+    border-color: rgba(255, 171, 64, 0.3);
+    color: #ffab40;
+}
+.notification-error,
+.alert-danger {
+    background-color: rgba(255, 82, 82, 0.08);
+    border-color: rgba(255, 82, 82, 0.3);
+    color: #ff5252;
+}
+
+// ── SELECTION HIGHLIGHT ──────────────────────────────────────
+::selection {
+    background: rgba(0, 230, 118, 0.25);
+    color: #e0fff0;
+}

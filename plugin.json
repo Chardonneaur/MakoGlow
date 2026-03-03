@@ -1,0 +1,19 @@
+{
+    "name": "MakoGlow",
+    "description": "A dark atmospheric theme inspired by the neon glow of a dystopian city powered by life energy. Deep midnight blacks, glowing emerald greens, and electric cyan accents.",
+    "version": "1.0.0",
+    "theme": true,
+    "stylesheet": "stylesheets/main.less",
+    "require": {
+        "matomo": ">=5.0.0-b1,<6.0.0-b1"
+    },
+    "authors": [
+        {
+            "name": "Matomo User",
+            "homepage": ""
+        }
+    ],
+    "license": "GPL-3.0+",
+    "keywords": ["theme", "dark", "mako", "glow", "cyberpunk", "green", "neon"],
+    "category": "theme"
+}
